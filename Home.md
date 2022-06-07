@@ -46,3 +46,13 @@ The material used to visualise the cube takes in uniforms which are values that 
 
 ## Shaders:
 ### VolumeShader
+
+## Protocol Buffer
+
+### REGISTER_VIEWER
+Registers the viewer with the backend.
+Responds with REGISTER_VIEWER_ACK
+
+### REGISTER_VIEWER_ACK
+Acknowledgement response for REGISTER_VIEWER.
+Informs the frontend whether the session was correctly created.
